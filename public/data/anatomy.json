@@ -8,54 +8,6 @@
     "explanation": "The labeled superior/inferior vena cava, aorta, pulmonary artery and veins, atria, and ventricles identify this as a dissection of the heart, demonstrating the four-chamber cardiac anatomy."
   },
   {
-    "id": "paanat-002",
-    "imageRef": "paanat-002_pa004_f04.png",
-    "answer": "Recanalization",
-    "brick": "Thrombosis and Its Consequences",
-    "category": "Histology & Cell Biology",
-    "explanation": "New endothelial-lined lumina forming through an organized thrombus create channels that partially restore blood flow through the previously occluded vessel."
-  },
-  {
-    "id": "paanat-003",
-    "imageRef": "paanat-003_pa011_f01.png",
-    "answer": "Mycobacterium tuberculosis",
-    "brick": "Chronic Infections",
-    "category": "Histology & Cell Biology",
-    "explanation": "The acid-fast (Ziehl-Neelsen) stain highlights Mycobacterium tuberculosis because its mycolic-acid-rich waxy cell wall retains carbolfuchsin even after acid-alcohol washing."
-  },
-  {
-    "id": "paanat-004",
-    "imageRef": "paanat-004_pa011_f10.png",
-    "answer": "Treponema pallidum",
-    "brick": "Chronic Infections",
-    "category": "Histology & Cell Biology",
-    "explanation": "Silver stains reveal the corkscrew-shaped spirochete Treponema pallidum, the causative agent of syphilis."
-  },
-  {
-    "id": "paanat-005",
-    "imageRef": "paanat-005_pa012_f07.png",
-    "answer": "Pneumocystis jirovecii",
-    "brick": "Chronic Infections",
-    "category": "Histology & Cell Biology",
-    "explanation": "The frothy casts and silver-positive cyst walls identify Pneumocystis jirovecii pneumonia, a defining opportunistic infection of AIDS. It characteristically produces bilateral interstitial infiltrates with diffuse ground-glass opacities on CT."
-  },
-  {
-    "id": "paanat-006",
-    "imageRef": "paanat-006_pa012_f09.png",
-    "answer": "Kaposi sarcoma",
-    "brick": "Chronic Infections",
-    "category": "Histology & Cell Biology",
-    "explanation": "Kaposi sarcoma is composed of proliferating spindled endothelial cells and is associated with HHV-8 (also called KSHV). It is a secondary neoplasm of AIDS, presenting as cutaneous, mucosal, or visceral violaceous lesions."
-  },
-  {
-    "id": "paanat-007",
-    "imageRef": "paanat-007_pa012_f10.png",
-    "answer": "Effusion lymphoma",
-    "brick": "Chronic Infections",
-    "category": "Histology & Cell Biology",
-    "explanation": "Primary effusion lymphoma is an aggressive B-cell lymphoma of body-cavity effusions associated with HHV-8 (often with EBV co-infection). Like other AIDS lymphomas it arises from viral-induced transformation in the setting of immunosuppression."
-  },
-  {
     "id": "paanat-008",
     "imageRef": "paanat-008_pa013_f01.png",
     "answer": "HLA complex",
