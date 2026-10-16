@@ -158,5 +158,101 @@
     "brick": "Wound Healing and Tissue Repair",
     "category": "Histology & Cell Biology",
     "explanation": "The layer shown between epithelium and interstitium is the basement membrane, a specialized extracellular matrix rich in type IV collagen and laminin that provides an anchoring, supporting surface for the growth of epithelial, endothelial, and smooth muscle cells."
+  },
+  {
+    "id": "paanat-027",
+    "imageRef": "paanat-027_pa37_f05.jpg",
+    "answer": "Neurons",
+    "category": "Histology & Cell Biology",
+    "brick": "Introduction to Histology and Histology of Connective Tissue",
+    "explanation": "Typical neurons have elongated processes (dendrites and axons) and a cell body with a single nucleus and a prominent nucleolus. Their appearance varies somewhat by brain location. Nervous tissue is made of two cell types: neurons and glial cells."
+  },
+  {
+    "id": "paanat-028",
+    "imageRef": "paanat-028_pa37_f06.jpg",
+    "answer": "Peripheral nerve",
+    "category": "Histology & Cell Biology",
+    "brick": "Introduction to Histology and Histology of Connective Tissue",
+    "explanation": "In a longitudinal section of normal peripheral nerve, the nerve fibers look wavy, and the dark nuclei belong to Schwann cells. Oligodendrocytes do the equivalent myelinating job only in the CNS."
+  },
+  {
+    "id": "paanat-029",
+    "imageRef": "paanat-029_pa37_f15.jpg",
+    "answer": "Adipose tissue",
+    "category": "Histology & Cell Biology",
+    "brick": "Introduction to Histology and Histology of Connective Tissue",
+    "explanation": "Adipocytes are resident connective tissue cells that store, make and release fat. In H&E preparations the fat washes out, leaving only a round white space with a nucleus pushed to the edge. This is mature adipose tissue."
+  },
+  {
+    "id": "paanat-030",
+    "imageRef": "paanat-030_pa37_f16.jpg",
+    "answer": "Fibroblast",
+    "category": "Histology & Cell Biology",
+    "brick": "Introduction to Histology and Histology of Connective Tissue",
+    "explanation": "Fibroblasts make collagen and elastic fibers and much of the ground substance. Resting fibroblasts have an oval nucleus; active ones become fusiform, with abundant RER and Golgi. They normally do not divide by mitosis except during wound healing."
+  },
+  {
+    "id": "paanat-031",
+    "imageRef": "paanat-031_pa38_f25.jpg",
+    "answer": "Cardiac muscle",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Muscle and Nervous Tissue",
+    "explanation": "The cells are striated (S) with centrally placed nuclei (N) and dark transverse lines (I), the intercalated discs. Intercalated discs are unique to cardiac muscle. Skeletal muscle has many peripheral nuclei and no intercalated discs, and smooth muscle is not striated."
+  },
+  {
+    "id": "paanat-032",
+    "imageRef": "paanat-032_pa38_f32.jpg",
+    "answer": "Neuron",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Muscle and Nervous Tissue",
+    "explanation": "The neuron cell body has a single nucleus with a prominent nucleolus. Its cytoplasm contains abundant rough ER that stains deep purple and granular, called Nissl substance. The axon hillock is pale because it lacks Nissl substance."
+  },
+  {
+    "id": "paanat-033",
+    "imageRef": "paanat-033_pa38_f34.jpg",
+    "answer": "Ependymal cells",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Muscle and Nervous Tissue",
+    "explanation": "Ependymal cells are columnar or cuboidal epithelial cells that line the brain's ventricles and the central canal of the spinal cord. In some areas they have cilia that help move CSF, and modified ependymal cells help form the choroid plexus, which produces CSF."
+  },
+  {
+    "id": "paanat-034",
+    "imageRef": "paanat-034_pa38_f38.jpg",
+    "answer": "Schwann cell",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Muscle and Nervous Tissue",
+    "explanation": "Schwann cells myelinate axons in the PNS. As each cell wraps an axon, its cytoplasm is squeezed out, forming the major dense line and the intraperiod line. Unlike oligodendrocytes, which can myelinate multiple axons, each Schwann cell myelinates only one segment of one axon."
+  },
+  {
+    "id": "paanat-035",
+    "imageRef": "paanat-035_pa38_f39.jpg",
+    "answer": "Peripheral nerve",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Muscle and Nervous Tissue",
+    "explanation": "On light microscopy, peripheral nerve is a wavy, pink-textured bundle surrounded by perineurium. Axons appear as dark-pink lines with bubbly-looking myelin around them, and you can see the oval nuclei of Schwann cells and the flatter nuclei of fibroblasts."
+  },
+  {
+    "id": "paanat-036",
+    "imageRef": "paanat-036_pa40_f42.jpg",
+    "answer": "Goblet cell",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Epithelial Tissue (2 of 2)",
+    "explanation": "These are goblet cells, which are unicellular exocrine glands named for their wine-glass shape. They are scattered among the columnar cells lining the intestinal and respiratory tracts and release their product (mucus) by exocytosis. Their mucin-filled cytoplasm looks pale on H&E."
+  },
+  {
+    "id": "paanat-037",
+    "imageRef": "paanat-037_pa40_f45.jpg",
+    "answer": "Sebaceous gland",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Epithelial Tissue (2 of 2)",
+    "explanation": "S marks sebaceous glands, which sit beside hair follicles and are the classic holocrine glands. Their cells accumulate lipid-rich sebum until the whole cell breaks apart and becomes the secretion. This is also why a sebaceous cyst comes back after simple drainage: the glandular lining stays behind."
+  },
+  {
+    "id": "paanat-038",
+    "imageRef": "paanat-038_pa40_f47.jpg",
+    "answer": "Gap junction",
+    "category": "Histology & Cell Biology",
+    "brick": "Histology of Epithelial Tissue (2 of 2)",
+    "explanation": "This is a gap junction. Connexins assemble into a cylindrical connexon that can open or close, which lets small ions and molecules pass directly from one cell to the next. That allows epithelial cells, and cardiac muscle cells, to act as a coordinated unit. The distractors describe the other junctions: tight junctions seal the space, hemidesmosomes anchor to the basement membrane, belt desmosomes link actin, and spot desmosomes link intermediate filaments."
   }
 ]
